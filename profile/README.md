@@ -1,71 +1,84 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/pexai-consulting/.github/main/profile/assets/pexai-logo-dark.svg">
-  <img alt="Pex.AI Consulting" src="https://raw.githubusercontent.com/pexai-consulting/.github/main/profile/assets/pexai-logo.svg" width="420">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/pexai-consulting/.github/main/profile/assets/pexai-logo-branco.png">
+  <img alt="Pex.AI Consult" src="https://raw.githubusercontent.com/pexai-consulting/.github/main/profile/assets/pexai-logo.png" width="460">
 </picture>
 
-### Dados, automação e inteligência artificial aplicados ao dia a dia de empresas
+<br><br>
 
-![Dados](https://img.shields.io/badge/Dados-0B1F3A?style=for-the-badge)
-![Automação](https://img.shields.io/badge/Automação-14C8B4?style=for-the-badge)
-![IA aplicada](https://img.shields.io/badge/IA%20aplicada-0B1F3A?style=for-the-badge)
-![Feito no Brasil](https://img.shields.io/badge/Feito%20no-Brasil-14C8B4?style=for-the-badge)
+**C O N S U L T O R I A &nbsp; E M &nbsp; I N T E L I G Ê N C I A &nbsp; A R T I F I C I A L**
+
+### Inteligência artificial aplicada a decisões mais inteligentes.
+
+![IA aplicada](https://img.shields.io/badge/IA%20aplicada-6725E8?style=for-the-badge)
+![Dados](https://img.shields.io/badge/Dados-131E38?style=for-the-badge)
+![Automação](https://img.shields.io/badge/Automa%C3%A7%C3%A3o-6725E8?style=for-the-badge)
+![Decisões](https://img.shields.io/badge/Decis%C3%B5es-131E38?style=for-the-badge)
 
 </div>
 
 ---
 
-## 👋 Quem somos
+## Essência
 
-A **Pex.AI Consulting** transforma os dados que a empresa **já possui** (notas fiscais, ERPs, CRMs, planilhas e bases públicas do governo) em **controles automáticos e painéis de decisão**, sem projetos longos nem troca de sistemas.
+A **Pex.AI Consult** transforma inteligência artificial em **valor prático** para organizações.
 
-Trabalhamos lado a lado com quem opera o negócio: entendemos a dor, entregamos um protótipo rápido e evoluímos até a solução estar rodando no dia a dia.
+Comunicamos **clareza, confiança e domínio tecnológico**: cada solução precisa ser útil, compreensível e orientada a resultados. Partimos dos dados que a empresa já tem (notas fiscais, ERPs, CRMs, planilhas e bases públicas) e entregamos controles automáticos e painéis que apoiam decisões reais.
 
-## 🧩 O que fazemos
+## O que fazemos
 
-| | Serviço | Exemplo de entrega |
+| | Solução | Na prática |
 | --- | --- | --- |
-| 🔌 | **Integração de sistemas e ERPs** | Conexão via API com o ERP do cliente, sem digitação duplicada |
-| 📦 | **Controle operacional automático** | Estoque com entradas, saídas, saldo e histórico calculados direto das NF-e |
-| 📊 | **Inteligência de mercado** | Painéis mensais com dados oficiais de comércio exterior, preços e origens |
-| 🤖 | **IA aplicada** | Leitura de documentos, automação de rotinas e apoio à decisão |
+| ◆ | **IA aplicada a decisões** | Assistentes que recomendam ações com fonte e cálculo visíveis, sem caixa-preta |
+| ◆ | **Integração de sistemas e ERPs** | Conexão via API com o sistema do cliente, sem digitação duplicada |
+| ◆ | **Controle operacional automático** | Estoque com entradas, saídas, saldo e histórico calculados direto das NF-e |
+| ◆ | **Inteligência de mercado** | Painéis mensais com dados oficiais de comércio exterior, preços e origens |
 
-## 🛠️ Como trabalhamos
+## Como trabalhamos
 
 ```mermaid
 flowchart LR
-    A[🔍 Diagnóstico<br/>processo e dados] --> B[⚡ Protótipo rápido<br/>validado com o usuário]
-    B --> C[🚀 Implantação<br/>documentada]
-    C --> D[📈 Acompanhamento<br/>e evolução]
-    D -. novas demandas .-> A
+    A[Diagnóstico<br/>processo e dados] --> B[Protótipo rápido<br/>validado com quem usa]
+    B --> C[Implantação<br/>documentada]
+    C --> D[Acompanhamento<br/>e evolução]
+    D -. novas oportunidades .-> A
+    style A fill:#131E38,stroke:#131E38,color:#fff
+    style B fill:#6725E8,stroke:#6725E8,color:#fff
+    style C fill:#131E38,stroke:#131E38,color:#fff
+    style D fill:#6725E8,stroke:#6725E8,color:#fff
 ```
 
-1. **Diagnóstico:** mapeamos o processo e os dados disponíveis.
-2. **Protótipo rápido:** algo que o cliente vê e usa em dias, não meses.
-3. **Implantação:** com documentação clara e transferência de conhecimento.
-4. **Acompanhamento:** evolução contínua conforme o negócio cresce.
+## Como falamos de tecnologia
 
-## 💡 Nossos princípios
+Falamos de tecnologia **com clareza e propósito**. Preferimos benefícios compreensíveis a jargões desnecessários. Nossa comunicação é segura, útil e próxima.
 
-- **Dados confiáveis:** fontes oficiais, método explícito e nada inventado.
+> *A inteligência artificial pode simplificar processos e apoiar decisões melhores.*
+
+## Princípios
+
+- **Dados confiáveis:** fontes oficiais, método explícito e nenhum número sem origem.
 - **Segurança primeiro:** integrações somente leitura sempre que possível e credenciais fora do código.
 - **Simples de manter:** poucas dependências, tudo documentado e auditável.
 
-## 🏗️ Projetos
+## Projetos
 
 Os projetos de clientes são **privados** e acompanhados no quadro **Projetos Pex.AI** da organização.
 
 | Setor | Projeto | Status |
 | --- | --- | --- |
-| Materiais de construção | Controle de estoque a partir das NF-e do ERP + painel de importação de cimento | 🟢 Em andamento |
+| Materiais de construção | Controle de estoque a partir das NF-e do ERP, painel de importação e assistente de recomendações | 🟣 Em andamento |
 
 ---
 
 <div align="center">
 
-**Vamos conversar?** Fale com [Patrick Borges de Melo](https://github.com/Trickmelo), fundador da Pex.AI Consulting.
+<img src="https://raw.githubusercontent.com/pexai-consulting/.github/main/profile/assets/pexai-simbolo.png" alt="" width="56">
 
-<sub>© 2026 Pex.AI Consulting</sub>
+**Pex.AI Consult:** inteligência artificial com clareza, confiança e impacto.
+
+Fale com [Patrick Borges de Melo](https://github.com/Trickmelo), fundador.
+
+<sub>© 2026 Pex.AI Consult</sub>
 
 </div>
