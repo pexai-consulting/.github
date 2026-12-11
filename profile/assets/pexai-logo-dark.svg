@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 120" width="560" height="120" role="img" aria-label="Pex.AI Consulting">
+  <rect width="120" height="120" rx="26" fill="#14C8B4"/>
+  <path d="M41 35 H62 A15 15 0 0 1 62 65 H41" fill="none" stroke="#0B1F3A" stroke-width="14" stroke-linejoin="round"/>
+  <rect x="34" y="28" width="14" height="64" rx="7" fill="#0B1F3A"/>
+  <circle cx="84" cy="86" r="8" fill="#FFFFFF"/>
+  <text x="146" y="72" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="60" font-weight="800" fill="#FFFFFF" letter-spacing="-1">Pex<tspan fill="#14C8B4">.AI</tspan></text>
+  <text x="150" y="104" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="19" font-weight="600" fill="#A9B6C8" letter-spacing="8">CONSULTING</text>
+</svg>
